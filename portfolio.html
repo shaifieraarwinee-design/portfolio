@@ -10,6 +10,24 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
     <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script> 
     <link rel="stylesheet" href="style.css">
+    <style>
+      /* Each viewBox frames one original screenshot from the project report. */
+      .fyp-cover, .fyp-gallery svg { display: block; overflow: hidden; }
+      .fyp-gallery { background: #161c20; color: #f6f6f0; }
+      .fyp-gallery figure { margin: 0; flex: 0 0 100%; min-width: 0; }
+      .fyp-gallery svg { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+      .fyp-gallery figcaption {
+        min-height: 4.25rem; padding: .5rem 3.25rem; display: grid;
+        place-items: center; text-align: center; font-size: .86rem; line-height: 1.35;
+      }
+      .fyp-gallery .carousel-btn { top: auto; bottom: .875rem; transform: none;
+        background: rgba(255,255,255,.14); }
+      .fyp-gallery .carousel-btn:hover { background: rgba(255,255,255,.32); }
+      #im-just-a-student .detail-category { color: #474940; letter-spacing: .08em; font-size: .88rem; }
+      #im-just-a-student .detail-description { margin-bottom: 1rem; }
+      @media (min-width: 1050px) { .fyp-gallery { width: 48%; } }
+      @media (max-width: 900px) { #im-just-a-student .detail-text-container { width:100%; } }
+    </style>
   </head>
   <body>
     <nav class="navbar">
@@ -29,12 +47,13 @@
           My <span class="highlight-text">Creative Works</span>
         </h1>
         <p class="subtitle" style="margin: 0 auto; text-align: center;">
-          A collection of my projects in Web Development, Animation, and Video Production.
+          My work in game development, web development, animation, video production and graphic design.
         </p>
       </div>
 
       <div class="portfolio-filters">
         <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="game">Game Development</button>
         <button class="filter-btn" data-filter="web">Web Dev</button>
         <button class="filter-btn" data-filter="animation">Animation</button>
         <button class="filter-btn" data-filter="video">Video</button>
@@ -42,6 +61,20 @@
       </div>
 
       <div class="portfolio-grid">
+        <div class="glass-card project-card" data-category="game">
+          <div class="project-image-container">
+            <svg class="project-image fyp-cover" viewBox="9 2 741 415" preserveAspectRatio="xMinYMin slice" role="img" aria-label="I’m Just a Student title screen in a dark computer lab">
+              <image href="fyp-menu.jpg" width="1544" height="1000"></image>
+            </svg>
+          </div>
+          <div class="project-content">
+            <span class="project-category">Game Development · Final Year Project</span>
+            <h3 class="project-title">I’m Just a Student</h3>
+            <p class="project-desc">I used photogrammetry to turn phone footage of my campus into 3D models, then built playable environments for my horror game in Unreal Engine 5.</p>
+            <a href="#im-just-a-student" class="project-link view-detail-btn" data-project-id="im-just-a-student">View Project <i data-lucide="arrow-right" style="width: 16px;"></i></a>
+          </div>
+        </div>
+
         
         <div class="glass-card project-card" data-category="web">
           <div class="project-image-container">
@@ -107,6 +140,55 @@
 	   </div>
       
       <section class="project-details-section">
+        <div id="im-just-a-student" class="project-detail-content glass-card" style="display: none;">
+            <div class="carousel-container fyp-gallery" role="region" aria-label="Game screenshots and 3D model">
+              <div class="carousel-track">
+                <figure class="carousel-img">
+                  <svg viewBox="793 2 740 416" role="img" aria-label="Mio, a white cat, waits in front of the closed lift doors">
+                    <image href="fyp-lift.jpg" width="1544" height="492"></image>
+                  </svg>
+                  <figcaption>1 / 5 · Mio in the lift</figcaption>
+                </figure>
+                <figure class="carousel-img">
+                  <svg viewBox="10 2 739 416" role="img" aria-label="A shadow blocks the red-lit corridor and asks when the player last rested">
+                    <image href="fyp-encounters.jpg" width="1544" height="1000"></image>
+                  </svg>
+                  <figcaption>2 / 5 · The Entity on Level Not 9</figcaption>
+                </figure>
+                <figure class="carousel-img">
+                  <svg viewBox="10 510 739 416" role="img" aria-label="A dark cloud appears in the reflection of a wall mirror">
+                    <image href="fyp-encounters.jpg" width="1544" height="1000"></image>
+                  </svg>
+                  <figcaption>3 / 5 · The mirror encounter</figcaption>
+                </figure>
+                <figure class="carousel-img">
+                  <svg viewBox="0 0 1139 712" role="img" aria-label="Overhead view of the reconstructed ninth-floor corridor and lift openings">
+                    <image href="fyp-corridor.jpg" width="1139" height="712"></image>
+                  </svg>
+                  <figcaption>4 / 5 · Level 9 corridor model</figcaption>
+                </figure>
+                <figure class="carousel-img">
+                  <svg viewBox="9 2 741 416" role="img" aria-label="The main menu over a darkened campus computer lab">
+                    <image href="fyp-menu.jpg" width="1544" height="1000"></image>
+                  </svg>
+                  <figcaption>5 / 5 · Main menu</figcaption>
+                </figure>
+              </div>
+              <button type="button" aria-label="Previous game image" class="carousel-btn prev-btn">&#8249;</button>
+              <button type="button" aria-label="Next game image" class="carousel-btn next-btn">&#8250;</button>
+            </div>
+            <div class="detail-text-container">
+              <h2 class="detail-title">I’m Just a Student</h2>
+              <span class="detail-category">Final Year Project · Game Development · 2026</span>
+              <p class="detail-description"><strong>Photogrammetry</strong><br>I filmed campus spaces from several angles with a Pixel 7 Pro. Polycam matched details across overlapping frames to reconstruct textured 3D models. In Blender, I repaired gaps and reduced the polygon count for real-time gameplay.</p>
+              <p class="detail-description"><strong>Unreal Engine 5</strong><br>I imported the models into Unreal Engine 5 and set up collision so players could walk through the corridors without passing through walls. I added interactive lift doors, flickering lights and spatial audio to build tension.</p>
+              <p class="detail-description"><strong>Playtesting</strong><br>In a survey of 30 players, the game received an average tension rating of 4.4 out of 5.</p>
+              <div class="detail-actions">
+                <a href="#" class="back-to-grid-btn">Back to Portfolio</a>
+              </div>
+            </div>
+        </div>
+
         
         <div id="project-1-detail" class="project-detail-content glass-card" style="display: none;">
           
