@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shai - Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script> 
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="portfolio.html" class="active" aria-current="page">Portfolio</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="comment.html">Comment</a></li>
+      </ul>
+    </nav>
+
+    <main class="portfolio-container">
+      
+      <div class="portfolio-header">
+        <h1 class="bio-title">
+          My <span class="highlight-text">Creative Works</span>
+        </h1>
+        <p class="subtitle" style="margin: 0 auto; text-align: center;">
+          A collection of my projects in Web Development, Animation, and Video Production.
+        </p>
+      </div>
+
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="animation">Animation</button>
+        <button class="filter-btn" data-filter="video">Video</button>
+        <button class="filter-btn" data-filter="design">Graphic Design</button>
+      </div>
+
+      <div class="portfolio-grid">
+        
+        <div class="glass-card project-card" data-category="web">
+          <div class="project-image-container">
+            <img src="https://i.imgur.com/o3AYy5i.jpeg" alt="Chatbot System" class="project-image">
+          </div>
+          <div class="project-content">
+            <span class="project-category">Web Development</span>
+            <h3 class="project-title">AI Chatbot System</h3>
+            <p class="project-desc">During my foundation study, I created a project integrating AI to create an intelligent chatbot interface for student assistance.</p>
+            <a href="#project-1-detail" class="project-link view-detail-btn" data-project-id="project-1-detail">View Project <i data-lucide="arrow-right" style="width: 16px;"></i></a>
+          </div>
+        </div>
+
+        <div class="glass-card project-card" data-category="animation">
+          <div class="project-image-container">
+            <img src="https://i.imgur.com/Byf9632.png" alt="Ice Cream" class="project-image">
+          </div>
+          <div class="project-content">
+            <span class="project-category">3D Animation</span>
+            <h3 class="project-title">Ice Cream Commercial</h3>
+            <p class="project-desc">A three person group project creating a 3D animated advertisement for an ice cream brand using Blender.</p>
+            <a href="#project-2-detail" class="project-link view-detail-btn" data-project-id="project-2-detail">Watch Video <i data-lucide="play-circle" style="width: 16px;"></i></a>
+          </div>
+        </div>
+
+        <div class="glass-card project-card" data-category="video">
+          <div class="project-image-container">
+            <img src="https://i.imgur.com/C0H4Xgd.png" alt="Music Video" class="project-image">
+          </div>
+          <div class="project-content">
+            <span class="project-category">Video Production</span>
+            <h3 class="project-title">Experimental Music Video</h3>
+            <p class="project-desc">Edited using Adobe After Effects and Premiere Pro, exploring visual rhythm and effects.</p>
+            <a href="#project-3-detail" class="project-link view-detail-btn" data-project-id="project-3-detail">Watch Video <i data-lucide="play-circle" style="width: 16px;"></i></a>
+          </div>
+        </div>
+
+        <div class="glass-card project-card" data-category="design">
+          <div class="project-image-container">
+            <img src="https://i.imgur.com/QBuaphK.jpeg" alt="Canva Design" class="project-image">
+          </div>
+          <div class="project-content">
+            <span class="project-category">Graphic Design</span>
+            <h3 class="project-title">Designing Marketing Posters</h3>
+            <p class="project-desc">The design of posters for marketing products and events using Canva.</p>
+            <a href="#project-4-detail" class="project-link view-detail-btn" data-project-id="project-4-detail">View Posters <i data-lucide="github" style="width: 16px;"></i></a>
+          </div>
+        </div>
+		
+		<div class="glass-card project-card" data-category="design">
+          <div class="project-image-container">
+            <img src="https://i.imgur.com/ly59jYj.png" alt="Ebook Design Mockup" class="project-image">
+          </div>
+         <div class="project-content">
+           <span class="project-category">Graphic Design</span>
+           <h3 class="project-title">Ebook Layout and Cover Design</h3>
+           <p class="project-desc">Complete conceptual design and layout for a technical ebook, aiming to introduce Multimedia Technology in UMSKAL.</p>
+           <a href="https://heyzine.com/flip-book/aec8f78264.html" class="project-link" target="_blank">
+           Read E-book <i data-lucide="external-link" style="width: 16px;"></i>
+           </a>
+         </div>
+        </div>
+	   </div>
+      
+      <section class="project-details-section">
+        
+        <div id="project-1-detail" class="project-detail-content glass-card" style="display: none;">
+          
+          <div class="carousel-container portrait-carousel">
+            <div class="carousel-track">
+              <img src="https://i.imgur.com/1u6cqMz.jpeg" alt="Chatbot Booth" class="carousel-img">
+              <img src="https://i.imgur.com/i9IPU9c.jpeg" alt="Chatbot Poster" class="carousel-img">
+            </div>
+            <button aria-label="Previous image" class="carousel-btn prev-btn" data-target="project-1-detail">&#8249;</button>
+            <button aria-label="Next image" class="carousel-btn next-btn" data-target="project-1-detail">&#8250;</button>
+          </div>
+
+          <div class="detail-text-container">
+              <h2 class="detail-title">AI Chatbot System</h2>
+              <span class="detail-category">Web Development Project</span>
+              <p class="detail-description">
+                This project focused on developing a secure and intuitive web-based interface for an intelligent chatbot designed to assist students with common university inquiries. The implementation involved front-end development using modern HTML, CSS, and JavaScript for a responsive design, and a backend integration (simulated or real) to an AI language model. Key aspects included natural language processing efficiency, seamless user experience, and robust data handling.
+              </p>
+              <div class="detail-actions">
+                  <a href="#" class="back-to-grid-btn">Back to Portfolio</a>
+              </div>
+          </div>
+        </div>
+
+        <div id="project-2-detail" class="project-detail-content glass-card" style="display: none;">
+            
+            <div class="carousel-container landscape-carousel">
+                <div class="carousel-track">
+                <img src="https://i.imgur.com/Byf9632.png" alt="3D Render Still 1" class="carousel-img">
+                <img src="https://i.imgur.com/8GNC5hc.png" alt="3D Render Still 2" class="carousel-img">
+                <img src="https://i.imgur.com/M54rxDW.png" alt="storyboard" class="carousel-img">
+                </div>
+                <button aria-label="Previous image" class="carousel-btn prev-btn" data-target="project-2-detail">&#8249;</button>
+                <button aria-label="Next image" class="carousel-btn next-btn" data-target="project-2-detail">&#8250;</button>
+            </div>
+
+            <div class="detail-text-container">
+                <h2 class="detail-title">Ice Cream Commercial</h2>
+                <span class="detail-category">3D Animation Project</span>
+                <p class="detail-description">
+                    This collaborative project focused on the high-fidelity 3D visualization and animation of a consumer product for commercial use. The implementation utilized Blender for end-to-end production, including modeling the product and environment, and setting up dynamic camera sequences. Key technical aspects involved simulating realistic liquid physics (e.g., milk) and leveraging advanced lighting techniques to achieve a visually appetizing, broadcast-ready advertisement.
+                </p>
+                <div class="detail-actions">
+                    <a href="video.html#ice-cream" class="video-page-link">Watch Final Video <i data-lucide="video" style="width: 16px;"></i></a>
+                    <a href="#" class="back-to-grid-btn">Back to Portfolio</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="project-3-detail" class="project-detail-content glass-card" style="display: none;">
+          
+            <div class="carousel-container landscape-carousel">
+                <div class="carousel-track">
+                <img src="https://i.imgur.com/C0H4Xgd.png" alt="Storyboardmusicvideo" class="carousel-img">
+                <img src="https://i.imgur.com/f2GCq1K.jpeg" alt="GroupPhoto" class="carousel-img">
+                </div>
+                <button aria-label="Previous image" class="carousel-btn prev-btn" data-target="project-3-detail">&#8249;</button>
+                <button aria-label="Next image" class="carousel-btn next-btn" data-target="project-3-detail">&#8250;</button>
+            </div>
+
+            <div class="detail-text-container">
+                <h2 class="detail-title">Experimental Music Video</h2>
+                <span class="detail-category">Video Production and Post-Production</span>
+                <p class="detail-description">
+                    This experimental video production focused on advanced post-production techniques to create a compelling visual interpretation of an auditory piece. The workflow utilized Adobe Premiere Pro for precise sequencing and assembly, and heavily involved Adobe After Effects for complex motion graphics, color grading, and developing dynamic visual effects that synchronize directly with the music's rhythm and mood. The central goal was to craft an abstract, emotionally resonant experience that pushes the boundaries of cinematic expression..
+                </p>
+                <div class="detail-actions">
+                    <a href="video.html#music-video" class="video-page-link">Watch Full Video <i data-lucide="video" style="width: 16px;"></i></a>
+                    <a href="#" class="back-to-grid-btn">Back to Portfolio</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="project-4-detail" class="project-detail-content glass-card" style="display: none;">
+          
+            <div class="carousel-container portrait-carousel">
+                <div class="carousel-track">
+                <img src="https://i.imgur.com/Yi6EP0d.jpeg" alt="Poster Design 1" class="carousel-img">
+                <img src="https://i.imgur.com/L7lpfud.jpeg" alt="Poster Design 2" class="carousel-img">
+                <img src="https://i.imgur.com/g09U8zk.jpeg" alt="Poster Design 3" class="carousel-img">
+                <img src="https://i.imgur.com/YVAijLD.jpeg" alt="Poster Design 4" class="carousel-img">
+                <img src="https://i.imgur.com/NSd1OKx.jpeg" alt="Poster Design 5" class="carousel-img">
+                </div>
+                <button aria-label="Previous image" class="carousel-btn prev-btn" data-target="project-4-detail">&#8249;</button>
+                <button aria-label="Next image" class="carousel-btn next-btn" data-target="project-4-detail">&#8250;</button>
+            </div>
+            
+            <div class="detail-text-container">
+                <h2 class="detail-title">Designing Marketing Posters</h2>
+                <span class="detail-category">Graphic Design</span>
+                <p class="detail-description">
+                    This project centered on the rapid, high-impact creation of visual marketing assets for various promotional events and products. Leveraging Canva's ecosystem, the workflow focused on applying core graphic design principles including color psychology, compositional hierarchy, and effective typography to generate coherent, brand-aligned posters optimized for digital and print formats. Key outcomes emphasized rapid iteration and professional visual communication.
+                </p>
+                <div class="detail-actions">
+                    <a href="#" class="back-to-grid-btn">Back to Portfolio</a>
+                </div>
+            </div>
+        </div>
+      </section>
+
+    </main>
+
+    <script src="script.js"></script>
+		<footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-contact">
+      <h4>Contact Me</h4>
+      <address>
+        <p>Email: <a href="mailto:shaifieraa@gmail.com">shaifieraa@gmail.com</a></p>
+        <p>Location: Labuan, Malaysia</p>
+      </address>
+    </div>
+
+  </div>
+  <div class="footer-bottom">
+    &copy; 2025 Shaifiera Arwine. All rights reserved.
+  </div>
+</footer>
+  </body>
+
+</html>

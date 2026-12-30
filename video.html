@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shai - Video Gallery</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script> 
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="video.html" class="active" aria-current="page">Video</a></li>
+        <li><a href="comment.html">Comment</a></li>
+      </ul>
+    </nav>
+
+    <main class="video-container"> 
+      
+      <div class="video-header">
+        <h1 class="bio-title">
+          My <span class="highlight-text">Video Portfolio</span>
+        </h1>
+        <p class="subtitle" style="margin: 0 auto; text-align: center;">
+          Showcasing my work in Video Production, and 3D Animation.
+        </p>
+      </div>
+
+      <div class="video-grid">
+        
+        <div id="ice-cream" class="glass-card video-card">
+          <div class="video-embed-container">
+            <iframe 
+                src="https://www.youtube.com/embed/xSmytPrjp1s?si=En8skGQmSlGx2uap" 
+                title="Ice Cream Commercial" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-content">
+            <span class="video-category">3D Animation</span>
+            <h3 class="video-title">Ice Cream Commercial (Blender)</h3>
+            <p class="video-desc">A group project focusing on product visualization, liquid simulation, and dynamic camera work executed entirely in Blender.</p>
+            <a href="portfolio.html#project-2-detail" class="video-link">View Project Details <i data-lucide="arrow-right" style="width: 16px;"></i></a>
+          </div>
+        </div>
+
+        <div id="music-video" class="glass-card video-card">
+          <div class="video-embed-container">
+            <iframe 
+                src="https://www.youtube.com/embed/tk7Y6cdvDpg?si=vVwbA6g5pEShyyeS" 
+                title="Experimental Music Video" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-content">
+            <span class="video-category">Video Production</span>
+            <h3 class="video-title">Experimental Music Video</h3>
+            <p class="video-desc">A personal piece exploring the synchronization of abstract visuals and effects with musical rhythm using Adobe After Effects.</p>
+            <a href="portfolio.html#project-3-detail" class="video-link">View Project Details <i data-lucide="arrow-right" style="width: 16px;"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+	  		<footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-contact">
+      <h4>Contact Me</h4>
+      <address>
+        <p>Email: <a href="mailto:shaifieraa@gmail.com">shaifieraa@gmail.com</a></p>
+        <p>Location: Labuan, Malaysia</p>
+      </address>
+    </div>
+
+  </div>
+  <div class="footer-bottom">
+    &copy; 2025 Shaifiera Arwine. All rights reserved.
+  </div>
+</footer>
+  </body>
+
+</html>

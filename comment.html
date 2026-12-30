@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shai - Guest Comments</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script> 
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="comment.html" class="active" aria-current="page">Comment</a></li>
+      </ul>
+    </nav>
+
+    <main class="comment-container"> 
+      
+      <div class="comment-header">
+        <h1 class="bio-title">
+          Share Your <span class="highlight-text">Feedback</span>
+        </h1>
+        <p class="subtitle" style="margin: 0 auto; text-align: center;">
+          Your email app will open with a draft. Press Send there to share your feedback with me.
+        </p>
+      </div>
+
+      <div class="glass-card comment-form-card">
+        <h2>Leave a Comment</h2>
+        <form id="comment-form">
+          
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" maxlength="60" name="name" required minlength="2" placeholder="e.g., Shaifiera Arwine">
+          </div>
+          
+          <div class="form-group">
+            <label for="comment">Your Comment</label>
+            <textarea id="comment" maxlength="500" name="comment" rows="5" required placeholder="This portfolio is fantastic!"></textarea>
+          </div>
+          
+          <button type="submit" class="submit-btn">
+            Open Email Draft <i data-lucide="send" style="width: 16px;"></i>
+          </button>
+          <div role="status" id="status-message" class="status-message"></div>
+        </form>
+      </div>
+
+      </main>
+
+    <script src="script.js"></script>
+		<footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-contact">
+      <h4>Contact Me</h4>
+      <address>
+        <p>Email: <a href="mailto:shaifieraa@gmail.com">shaifieraa@gmail.com</a></p>
+        <p>Location: Labuan, Malaysia</p>
+      </address>
+    </div>
+
+  </div>
+  <div class="footer-bottom">
+    &copy; 2025 Shaifiera Arwine. All rights reserved.
+  </div>
+</footer>
+  </body>
+
+</html>
